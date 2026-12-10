@@ -83,7 +83,7 @@
 ---
 
 ## Contact
-- **Discord:** `lndix`
+- **Discord:** `lyn.leyna`
 
 ---
 
