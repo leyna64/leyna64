@@ -19,7 +19,7 @@ On the security side I'm mostly into red teaming and reverse engineering, especi
 | | |
 |---|---|
 | **[Companella](https://github.com/leyna64/companella)** | Companion program for osu!mania that makes song selection and mapping less painful. Open source, and where most of my time goes. |
-| **HKL** | Compiler work for HKL, on top of LLVM. Private while it's still in progress. |
+| **[HKL](https://github.com/Hyper-Kepler-Language/hkl)** | Compiler work for HKL, on top of LLVM. |
 | **Game modding** | Mods and modding tools. Also private for now. |
 
 <details>
